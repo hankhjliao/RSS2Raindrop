@@ -17,7 +17,7 @@ jobs:
     - name: Set up Python 3.8
       uses: actions/setup-python@v6
       with:
-        python-version: '3.8'
+        python-version: '3.8.18'
     - name: Cache python dependencies
       uses: actions/cache@v5
       with:
